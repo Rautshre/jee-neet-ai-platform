@@ -1,0 +1,26 @@
+# ── LangChain core ─────────────────────────────────────────────────────────────
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
+
+# ── LangChain LLM providers (free tiers) ──────────────────────────────────────
+langchain-groq>=0.1.6          # Groq Cloud — llama3, mixtral (fast + free)
+langchain-mistralai>=0.1.8     # Mistral AI — mistral-small, open-mistral-7b
+
+# ── LangChain vector store ─────────────────────────────────────────────────────
+langchain-chroma>=0.1.2        # Chroma persistent vector store
+chromadb>=0.5.0
+
+# ── LangChain embeddings (runs fully locally, no API key) ─────────────────────
+langchain-huggingface>=0.0.3
+sentence-transformers>=2.7.0
+
+# ── PDF loading (used by LangChain PyPDFLoader) ────────────────────────────────
+pypdf>=4.0.0                   # PyPDFLoader backend
+
+# ── Console UI ────────────────────────────────────────────────────────────────
+rich>=13.7.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
